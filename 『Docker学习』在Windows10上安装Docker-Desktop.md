@@ -39,8 +39,14 @@
 
 ![](https://github.com/fantaro/KnowledgeBase/blob/master/after%20install%20WSL%202%20kernel%20update.jpg)
 
-5. 查看安装后Docker Desktop的版本信息
+5. GUI查看安装后Docker Desktop的版本信息
 
 ![](https://github.com/fantaro/KnowledgeBase/blob/master/About%20Docker%20Desktop.jpg)
 
 ![](https://github.com/fantaro/KnowledgeBase/blob/master/Docker%20Desktop_version.jpg)
+
+6. CLI查看安装后Docker Desktop的版本信息
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/CLI_cmd_version.jpg)
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/CLI_PowerShell_version.jpg)
