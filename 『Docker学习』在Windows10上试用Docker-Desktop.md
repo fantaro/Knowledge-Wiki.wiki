@@ -26,3 +26,15 @@
 ![](https://github.com/fantaro/KnowledgeBase/blob/master/Docker%20installing.jpg)
 
 ![](https://github.com/fantaro/KnowledgeBase/blob/master/Docker%20installed.jpg)
+
+4. Windows重启后更新WSL2内核（更行完需重启Windows）
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/install%20WSL%202%20kernel%20update.jpg)
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/Windows%20Subsystem%20for%20Linux%20Update%20Download.jpg)
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/Windows%20Subsystem%20for%20Linux%20Update%20Setup_1.jpg)
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/Windows%20Subsystem%20for%20Linux%20Update%20Setup_2.jpg)
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/after%20install%20WSL%202%20kernel%20update.jpg)
