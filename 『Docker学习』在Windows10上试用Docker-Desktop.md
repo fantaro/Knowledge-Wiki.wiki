@@ -13,6 +13,16 @@
 
 ![](https://github.com/fantaro/KnowledgeBase/blob/master/%E7%A1%AE%E8%AE%A4%E6%98%AF%E5%90%A6%E5%90%AF%E7%94%A8%E8%99%9A%E6%8B%9F%E5%8C%96.jpg)
 
-2. 启用Windows的Hyper-V功能，重启PC后生效
+2. 启用Windows的Hyper-V功能，重启Windows后生效
 
 ![](https://github.com/fantaro/KnowledgeBase/blob/master/%E5%90%AF%E7%94%A8Hyper-V%E5%8A%9F%E8%83%BD.jpg)
+
+3. 安装Docker Desktop（安装完需重启Windows）
+
+参考：[Docker for windows官方文档](https://docs.docker.com/docker-for-windows/install/)
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/Docker%20installer%20Configuration.jpg)
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/Docker%20installing.jpg)
+
+![](https://github.com/fantaro/KnowledgeBase/blob/master/Docker%20installed.jpg)
