@@ -1,6 +1,6 @@
-## 让 Hyper-V 虚拟机的IP地址固定
+## 让 Hyper V 虚拟机的IP地址固定
 
-默认情况下，Hyper-V 的虚拟机在每次重启后将重新获取IP地址，如果要把虚拟机作为服务器来使用，
+默认情况下，Hyper V 的虚拟机在每次重启后将重新获取IP地址，如果要把虚拟机作为服务器来使用，
 
 每次通过ssh远程访问前都要先确认该虚拟机的当前IP地址，非常麻烦！
 
@@ -16,7 +16,7 @@
 ***
 
 **操作步骤（Host端）**
-1. 打开 Hyper-V 的虚拟交换机管理画面
+1. 打开 Hyper V 的虚拟交换机管理画面
 
 ![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/1.png)
 
