@@ -18,40 +18,40 @@
 **操作步骤（Host端）**
 ### 1. 打开 Hyper-V 的虚拟交换机管理画面
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/1.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/1.png)
 
 ### 2. 新建内部虚拟交换机
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/2.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/2.png)
 
 ### 3. 设定内部虚拟交换机
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/3.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/3.png)
 
 ### 4. 设定内部虚拟交换机的适配器属性
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/4.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/4.png)
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/5.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/5.png)
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/6.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/6.png)
 
 ### 5. 执行PowerShell命令，建立NAT网络
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/7.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/7.png)
 
 **操作步骤（Guest端）**
 
 ### 6. 虚拟机网络设定
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/8.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/8.png)
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/9.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/9.png)
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/10.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/10.png)
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/11.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/11.png)
 
 ### 7. 网络疏通测试
 
-![](https://github.com/fantaro/KnowledgeBase/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/12.png)
+![](https://github.com/fantaro/Knowledge-Wiki/blob/master/Hyper-%EF%BC%B6%E5%86%85%E9%83%A8%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A(%E5%9B%BA%E5%AE%9AIP)/12.png)
